@@ -11,3 +11,5 @@ class Selection(Base):
     name = Column(String, nullable=False)
 
     version_id = Column(Integer, nullable=False)
+
+    node_ids = Column(String, nullable=False)

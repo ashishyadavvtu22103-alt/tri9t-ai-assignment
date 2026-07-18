@@ -13,14 +13,29 @@ class Node(Base):
 
     level = Column(Integer, nullable=False)
 
-    body = Column(Text)
+    body = Column(Text, nullable=True)
 
-    content_hash = Column(String)
+    content_hash = Column(String, nullable=False)
 
     parent_id = Column(Integer, ForeignKey("nodes.id"), nullable=True)
 
     version_id = Column(Integer, ForeignKey("versions.id"))
 
-    parent = relationship("Node", remote_side=[id])
+    # Parent -> Child relationship
+    parent = relationship(
+        "Node",
+        remote_side=[id],
+        back_populates="children"
+    )
 
-    version = relationship("Version")
+    children = relationship(
+        "Node",
+        back_populates="parent",
+        cascade="all, delete-orphan"
+    )
+
+    # Version relationship
+    version = relationship(
+        "Version",
+        back_populates="nodes"
+    )

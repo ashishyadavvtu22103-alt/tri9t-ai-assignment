@@ -1,0 +1,782 @@
+[
+    {
+        "page": 1,
+        "blocks": [
+            {
+                "text": "CardioTrack CT-200 Home Blood",
+                "font_size": 22.0,
+                "font": "NimbusSans-Bold"
+            },
+            {
+                "text": "Pressure Monitor \u2014 Technical &",
+                "font_size": 22.0,
+                "font": "NimbusSans-Bold"
+            },
+            {
+                "text": "User Manual",
+                "font_size": 22.0,
+                "font": "NimbusSans-Bold"
+            },
+            {
+                "text": "1. Device Overview",
+                "font_size": 16.5,
+                "font": "NimbusSans-Bold"
+            },
+            {
+                "text": "The CardioTrack CT-200 is an oscillometric, upper-arm blood pressure",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "monitor intended for home use by adult users. It measures systolic",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "pressure, diastolic pressure, and pulse rate, and stores up to 200",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "readings across two user pro\ufb01les.",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "1.1 Intended Use",
+                "font_size": 12.87,
+                "font": "NimbusSans-Bold"
+            },
+            {
+                "text": "The CT-200 is intended to non-invasively measure blood pressure and",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "pulse rate in adults with an arm circumference of 22\u201342 cm. It is not",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "intended for use on neonates, infants, or pregnant users, and is not a",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "diagnostic device \u2014 readings should be interpreted by a quali\ufb01ed",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "clinician.",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "1.2 Indications and Contraindications",
+                "font_size": 12.87,
+                "font": "NimbusSans-Bold"
+            },
+            {
+                "text": "The device should not be used on the arm ipsilateral to a mastectomy,",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "on limbs with an active intravenous line, or on users with severe",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "arrhythmia without clinician guidance, since oscillometric measurement",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "can be unreliable in these cases.",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "2. Physical and Electrical Speci\ufb01cations",
+                "font_size": 16.5,
+                "font": "NimbusSans-Bold"
+            }
+        ]
+    },
+    {
+        "page": 2,
+        "blocks": [
+            {
+                "text": "2.1 General Speci\ufb01cations",
+                "font_size": 12.87,
+                "font": "NimbusSans-Bold"
+            },
+            {
+                "text": "Parameter",
+                "font_size": 11.0,
+                "font": "NimbusSans-Bold"
+            },
+            {
+                "text": "Value",
+                "font_size": 11.0,
+                "font": "NimbusSans-Bold"
+            },
+            {
+                "text": "Measurement method",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "Oscillometric",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "Pressure range",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "0\u2013299 mmHg",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "Pulse range",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "40\u2013199 bpm",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "Accuracy (pressure)",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "\u00b13 mmHg",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "Accuracy (pulse)",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "\u00b15%",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "Power source",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "4x AA batteries or 6V DC adapter",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "Display",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "Backlit LCD",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "2.1.1.1 Battery Life Under Typical Use",
+                "font_size": 11.0,
+                "font": "NimbusSans-Bold"
+            },
+            {
+                "text": "Under typical use (three measurements per day), four AA alkaline",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "batteries provide approximately 300 measurement cycles before",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "requiring replacement. The device displays a low\u2011battery icon once",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "remaining capacity falls below 15%.",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "2.2 Cu\ufb00 Speci\ufb01cations",
+                "font_size": 12.87,
+                "font": "NimbusSans-Bold"
+            },
+            {
+                "text": "The standard cu\ufb00 supplied with the CT\u2011200 \ufb01ts arm circumferences of",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "22\u201332 cm. A separate large cu\ufb00 (part number CT200\u2011LC) is available for",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "32\u201342 cm and must be ordered separately; using the standard cu\ufb00",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "outside its rated range will produce inaccurate readings.",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "3. Device Operation",
+                "font_size": 16.5,
+                "font": "NimbusSans-Bold"
+            },
+            {
+                "text": "3.1 Powering On and Pro\ufb01le Selection",
+                "font_size": 12.87,
+                "font": "NimbusSans-Bold"
+            },
+            {
+                "text": "Press and hold the power button for one second to power on the device.",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            }
+        ]
+    },
+    {
+        "page": 3,
+        "blocks": [
+            {
+                "text": "Use the pro\ufb01le button to select User 1 or User 2 before beginning a",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "measurement; readings are stored against whichever pro\ufb01le is active at",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "the time of measurement.",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "3.2 Cu\ufb00 In\ufb02ation Sequence",
+                "font_size": 11.0,
+                "font": "NimbusSans-Bold"
+            },
+            {
+                "text": "On starting a measurement, the device in\ufb02ates the cu\ufb00 to an initial target",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "of 180 mmHg. If the user's pulse is not detected by 180 mmHg, the",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "device in\ufb02ates in 40 mmHg increments up to a maximum of 299 mmHg",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "before aborting with an error. De\ufb02ation occurs in controlled steps of",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "approximately 3 mmHg to capture oscillometric pulse data.",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "3.4 Auto Shuto\ufb00",
+                "font_size": 12.87,
+                "font": "NimbusSans-Bold"
+            },
+            {
+                "text": "To conserve battery, the CT\u2011200 automatically powers o\ufb00 after 60",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "seconds of inactivity on the home screen, and after 3 minutes of",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "inactivity if a measurement screen is left open without starting a reading.",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "3.3 Result Display and Classi\ufb01cation",
+                "font_size": 12.87,
+                "font": "NimbusSans-Bold"
+            },
+            {
+                "text": "After a completed measurement, the device displays systolic pressure,",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "diastolic pressure, and pulse rate simultaneously, along with a",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "classi\ufb01cation indicator (see 2.1, 4.3 for related speci\ufb01cations and alarm",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "thresholds) based on the most recent joint clinical guidance available at",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "time of manufacture.",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "1. Normal: systolic < 120 and diastolic < 80",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "2. Elevated: systolic 120\u2013129 and diastolic < 80",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "3. Hypertension Stage 1: systolic 130\u2013139 or diastolic 80\u201389",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "4. Hypertension Stage 2: systolic \u2265 140 or diastolic \u2265 90",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "5. Hypertensive Crisis: systolic > 180 or diastolic > 120 \u2014 device",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "recommends seeking immediate medical attention",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "4. Alarms and Safety Behavior",
+                "font_size": 16.5,
+                "font": "NimbusSans-Bold"
+            }
+        ]
+    },
+    {
+        "page": 4,
+        "blocks": [
+            {
+                "text": "4.1 Overpressure Protection",
+                "font_size": 12.87,
+                "font": "NimbusSans-Bold"
+            },
+            {
+                "text": "If cu\ufb00 pressure exceeds 299 mmHg at any point, or exceeds 300 mmHg",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "for longer than 3 seconds due to sensor fault, the device immediately",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "triggers an emergency de\ufb02ation valve, halting in\ufb02ation and venting the",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "cu\ufb00 within 2 seconds, independent of the main \ufb01rmware control loop.",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "4.2 Error Codes",
+                "font_size": 12.87,
+                "font": "NimbusSans-Bold"
+            },
+            {
+                "text": "Code",
+                "font_size": 11.0,
+                "font": "NimbusSans-Bold"
+            },
+            {
+                "text": "Meaning",
+                "font_size": 11.0,
+                "font": "NimbusSans-Bold"
+            },
+            {
+                "text": "Device Behavior",
+                "font_size": 11.0,
+                "font": "NimbusSans-Bold"
+            },
+            {
+                "text": "E1",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "Cu\ufb00 not connected or",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "leak detected",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "Aborts measurement, displays E1",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "E2",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "Motion artifact detected",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "during measurement",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "Aborts measurement, displays",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "E2, prompts retry",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "E3",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "Overpressure condition",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "Auto-de\ufb02ates within 2 seconds,",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "displays E3",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "E4",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "Low battery during",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "measurement",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "Aborts measurement, displays E4",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "E5",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "Internal sensor fault",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "Device disables measurement",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "function, displays E5 until",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "serviced",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "4.3 Alarm Thresholds",
+                "font_size": 12.87,
+                "font": "NimbusSans-Bold"
+            },
+            {
+                "text": "The device does not sound an audible alarm for elevated readings by",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "default; audible alarms are limited to the E1\u2013E5 error conditions above",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "and are user\u2011con\ufb01gurable in the settings menu, except for E3",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "(overpressure), which cannot be silenced for safety reasons.",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "5. Data Management",
+                "font_size": 16.5,
+                "font": "NimbusSans-Bold"
+            }
+        ]
+    },
+    {
+        "page": 5,
+        "blocks": [
+            {
+                "text": "5.1 Local Storage",
+                "font_size": 12.87,
+                "font": "NimbusSans-Bold"
+            },
+            {
+                "text": "The CT\u2011200 stores up to 100 readings per user pro\ufb01le in non\u2011volatile",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "memory. When storage is full, the oldest reading for that pro\ufb01le is",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "overwritten automatically; there is no user\u2011facing warning before this",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "occurs.",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "5.2 Bluetooth Sync",
+                "font_size": 12.87,
+                "font": "NimbusSans-Bold"
+            },
+            {
+                "text": "The device can pair with the CardioTrack companion app via Bluetooth",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "Low Energy. Readings sync automatically when the app is open and the",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "device is within range; there is no manual \"sync now\" trigger in \ufb01rmware",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "version 1.x.",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "6. Maintenance and Cleaning",
+                "font_size": 16.5,
+                "font": "NimbusSans-Bold"
+            },
+            {
+                "text": "6.1 Cleaning Instructions",
+                "font_size": 12.87,
+                "font": "NimbusSans-Bold"
+            },
+            {
+                "text": "Wipe the device body and cu\ufb00 exterior with a soft, dry cloth or one lightly",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "dampened with water. Do not submerge the device or cu\ufb00, and do not",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "use alcohol, solvents, or abrasive cleaners on the display.",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "6.2 Calibration",
+                "font_size": 12.87,
+                "font": "NimbusSans-Bold"
+            },
+            {
+                "text": "Anthropic recommends professional recalibration every 2 years or after",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "any drop or signi\ufb01cant impact. The device does not perform",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "self\u2011calibration; there is no \ufb01eld calibration procedure available to end",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "users.",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "7. Troubleshooting",
+                "font_size": 16.5,
+                "font": "NimbusSans-Bold"
+            }
+        ]
+    },
+    {
+        "page": 6,
+        "blocks": [
+            {
+                "text": "7.1 Error Codes",
+                "font_size": 12.87,
+                "font": "NimbusSans-Bold"
+            },
+            {
+                "text": "If a code from Section 4.2 appears and persists after following the",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "on\u2011screen retry prompt twice, users should discontinue use and contact",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "CardioTrack support rather than attempting further self\u2011diagnosis,",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "particularly for E5, which indicates an internal sensor fault.",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "7.2 Inconsistent Readings",
+                "font_size": 12.87,
+                "font": "NimbusSans-Bold"
+            },
+            {
+                "text": "Inconsistent readings between measurements are most commonly",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "caused by cu\ufb00 mispositioning, talking or moving during measurement, or",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "measuring within 30 minutes of exercise, ca\ufb00eine, or smoking; the",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "manual recommends resting quietly for 5 minutes before remeasuring.",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "8. Regulatory Information",
+                "font_size": 16.5,
+                "font": "NimbusSans-Bold"
+            },
+            {
+                "text": "8.1 Classi\ufb01cation",
+                "font_size": 12.87,
+                "font": "NimbusSans-Bold"
+            },
+            {
+                "text": "The CT\u2011200 is classi\ufb01ed as a Class II medical device under applicable",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "regulations for non\u2011invasive blood pressure monitors and has been",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "validated against relevant clinical accuracy standards for oscillometric",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            },
+            {
+                "text": "devices.",
+                "font_size": 11.0,
+                "font": "NimbusSans-Regular"
+            }
+        ]
+    }
+]
